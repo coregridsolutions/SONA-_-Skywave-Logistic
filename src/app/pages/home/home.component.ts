@@ -41,10 +41,12 @@ import { SaudiMapComponent } from '../../components/saudi-map/saudi-map.componen
         <div class="hero-visual-box animate-float">
           <div class="hero-photo-container">
             <img 
-              src="/skywave-logistics-hero-truck-riyadh.png" 
+              src="/skywave-logistics-hero-truck-riyadh.webp" 
               alt="Skywave Logistics commercial truck operating on a highway in Riyadh, Saudi Arabia" 
               class="hero-photo-img" 
-              loading="eager">
+              loading="eager"
+              fetchpriority="high"
+              decoding="async">
             <div class="hero-photo-overlay">
               <div class="hero-photo-tag">
                 <span class="hero-pulse-dot"></span>
@@ -106,10 +108,11 @@ import { SaudiMapComponent } from '../../components/saudi-map/saudi-map.componen
             
             <div class="section-photo-card mt-3">
               <img 
-                src="/skywave-logistics-fleet-saudi-arabia.png" 
+                src="/skywave-logistics-fleet-saudi-arabia.webp" 
                 alt="Skywave Logistics commercial fleet of trucks and delivery vans in Saudi Arabia" 
                 class="section-photo-img" 
-                loading="lazy">
+                loading="lazy"
+                decoding="async">
               <div class="photo-caption-badge">Commercial Fleet & Delivery Vans</div>
             </div>
           </div>
@@ -162,10 +165,11 @@ import { SaudiMapComponent } from '../../components/saudi-map/saudi-map.componen
 
         <div class="services-banner-card mb-4 reveal-scale">
           <img 
-            src="/skywave.png" 
+            src="/skywave.webp" 
             alt="Skywave Logistics warehouse loading operations and forklift dispatch in Saudi Arabia" 
             class="services-banner-img" 
-            loading="lazy">
+            loading="lazy"
+            decoding="async">
           <div class="photo-caption-badge">Kingdom-Wide Logistics Operations & Warehouse Dispatch</div>
         </div>
 
@@ -307,18 +311,20 @@ import { SaudiMapComponent } from '../../components/saudi-map/saudi-map.componen
             </div>
             <div class="section-photo-card mb-3">
               <img 
-                src="/skywave-fulfillment-warehouse.png" 
+                src="/skywave-fulfillment-warehouse.webp" 
                 alt="Skywave Logistics warehouse fulfillment and inventory packing operations in Saudi Arabia" 
                 class="section-photo-img" 
-                loading="lazy">
+                loading="lazy"
+                decoding="async">
               <div class="photo-caption-badge">Warehouse Receiving & Packing</div>
             </div>
             <div class="section-photo-card">
               <img 
-                src="/skywave-wms-warehouse-management.png" 
+                src="/skywave-wms-warehouse-management.webp" 
                 alt="Skywave Logistics WMS barcode scanning and warehouse management system" 
                 class="section-photo-img" 
-                loading="lazy">
+                loading="lazy"
+                decoding="async">
               <div class="photo-caption-badge">WMS Barcode Scan & Inventory Control</div>
             </div>
           </div>
@@ -363,10 +369,11 @@ import { SaudiMapComponent } from '../../components/saudi-map/saudi-map.componen
             </div>
             <div class="section-photo-card">
               <img 
-                src="/skywave-customs-clearance-saudi-arabia.png" 
+                src="/skywave-customs-clearance-saudi-arabia.webp" 
                 alt="Customs clearance Manifest inspection and container logistics operations in Saudi Arabia" 
                 class="section-photo-img" 
-                loading="lazy">
+                loading="lazy"
+                decoding="async">
               <div class="photo-caption-badge">Port Manifest Inspection & Cargo Clearance</div>
             </div>
           </div>
@@ -413,10 +420,11 @@ import { SaudiMapComponent } from '../../components/saudi-map/saudi-map.componen
             </div>
             <div class="section-photo-card">
               <img 
-                src="/skywave-ecommerce-logistics-fulfillment.png" 
+                src="/skywave-ecommerce-logistics-fulfillment.webp" 
                 alt="Skywave Logistics e-commerce fulfillment and last-mile parcel delivery operations" 
                 class="section-photo-img" 
-                loading="lazy">
+                loading="lazy"
+                decoding="async">
               <div class="photo-caption-badge">E-Commerce Parcel Sorting & Dispatch</div>
             </div>
           </div>
@@ -445,7 +453,7 @@ import { SaudiMapComponent } from '../../components/saudi-map/saudi-map.componen
             <div class="notice-callout mt-3">
               <strong>Enterprise SLA Commitment:</strong>
               <p class="mb-0">
-                Dedicated commercial vehicles, safety-vetted drivers, recurring scheduled routes, and proof-of-delivery (POD) receipt confirmation for corporate clients.
+                100% On-Time Delivery — Every Shipment, Every Time. Dedicated commercial vehicles, safety-vetted drivers, recurring scheduled routes, and proof-of-delivery (POD) receipt confirmation for corporate clients.
               </p>
             </div>
           </div>
@@ -463,10 +471,11 @@ import { SaudiMapComponent } from '../../components/saudi-map/saudi-map.componen
             </div>
             <div class="section-photo-card">
               <img 
-                src="/skywave-b2b-business-delivery.png" 
+                src="/skywave-b2b-business-delivery.webp" 
                 alt="Skywave Logistics B2B dedicated business delivery handover to Saudi enterprise customer" 
                 class="section-photo-img" 
-                loading="lazy">
+                loading="lazy"
+                decoding="async">
               <div class="photo-caption-badge">Dedicated B2B Delivery Handover</div>
             </div>
           </div>
@@ -513,10 +522,11 @@ import { SaudiMapComponent } from '../../components/saudi-map/saudi-map.componen
             </div>
             <div class="section-photo-card">
               <img 
-                src="/skywave-same-day-delivery-saudi.png" 
+                src="/skywave-same-day-delivery-saudi.webp" 
                 alt="Skywave Logistics express same-day delivery vehicle operating in Saudi Arabia" 
                 class="section-photo-img" 
-                loading="lazy">
+                loading="lazy"
+                decoding="async">
               <div class="photo-caption-badge">Express Same-Day Commercial Transit</div>
             </div>
           </div>
@@ -1648,7 +1658,7 @@ export class HomeComponent implements OnInit, AfterViewInit {
     },
     {
       q: 'How can I contact Skywave Logistics?',
-      a: 'You can submit a consultation request form on this page or connect directly via WhatsApp at +91 83019 23475.',
+      a: 'You can submit a consultation request form on this page or connect directly via WhatsApp at +966 57 009 7287.',
       open: false
     }
   ];
