@@ -365,6 +365,29 @@ import { ConfigService } from '../../services/config.service';
       .desktop-nav { display: none; }
       .mobile-toggle { display: flex; }
       .top-bar-lang { display: none; }
+      .top-bar-container {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .top-bar-info {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 0.5rem;
+      }
+      .cr-badge {
+        font-weight: 700;
+        white-space: nowrap;
+      }
+      .region-badge {
+        font-weight: 500;
+        white-space: nowrap;
+        text-align: right;
+        margin-left: auto;
+      }
     }
 
     .drawer-logo-img {
@@ -403,11 +426,19 @@ import { ConfigService } from '../../services/config.service';
         object-position: left center;
       }
       .top-bar {
-        font-size: 0.72rem;
-        padding: 0.2rem 0;
+        font-size: 0.75rem;
+        padding: 0.35rem 0.25rem;
+      }
+      .top-bar-container {
+        padding: 0 0.75rem;
+        width: 100%;
       }
       .top-bar-info {
-        gap: 0.75rem;
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 0.5rem;
       }
       .mobile-toggle {
         width: 30px;
@@ -419,6 +450,16 @@ import { ConfigService } from '../../services/config.service';
       }
     }
 
+    @media (max-width: 480px) {
+      .top-bar {
+        font-size: 0.7rem;
+        padding: 0.3rem 0;
+      }
+      .top-bar-container {
+        padding: 0 0.6rem;
+      }
+    }
+
     @media (max-width: 400px) {
       .site-logo-img {
         height: 44px;
@@ -426,6 +467,12 @@ import { ConfigService } from '../../services/config.service';
       }
       .nav-container {
         height: 60px;
+      }
+      .top-bar {
+        font-size: 0.68rem;
+      }
+      .top-bar-container {
+        padding: 0 0.5rem;
       }
     }
   `]
